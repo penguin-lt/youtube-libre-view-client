@@ -1,0 +1,6 @@
+{
+  "name": "LibreView",
+  "description": "Ad-free, privacy-first open-source YouTube front-end with SponsorBlock, Picture-in-Picture, background playback, custom themes, and offline downloads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
